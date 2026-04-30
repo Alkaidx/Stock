@@ -12,7 +12,8 @@
       "Bash(git clone *)",
       "WebFetch(domain:github.com)",
       "Bash(curl *)",
-      "Bash(happy *)"
+      "Bash(happy *)",
+      "Bash(git init *)"
     ]
   }
 }
