@@ -22,7 +22,8 @@
       "Bash(git pull *)",
       "Bash(git branch *)",
       "Bash(git symbolic-ref *)",
-      "Bash(git push *)"
+      "Bash(git push *)",
+      "Bash(npm list *)"
     ]
   }
 }
