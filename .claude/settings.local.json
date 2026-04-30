@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(chmod +w README.md)",
+      "Bash(chmod +w \"Stock_review _system/WaveformTheory-Clean/README.md\")",
+      "Bash(chmod 644 README.md)",
+      "Bash(python demo_alerts.py)",
+      "Bash(python test_alerts.py)",
+      "Bash(python test_tdx_integration.py)",
+      "Bash(python -c \"print\\('测试通达信路径'\\)\")",
+      "Bash(python test_basic.py)"
+    ]
+  }
+}
