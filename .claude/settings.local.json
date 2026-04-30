@@ -21,7 +21,8 @@
       "Bash(ssh *)",
       "Bash(git pull *)",
       "Bash(git branch *)",
-      "Bash(git symbolic-ref *)"
+      "Bash(git symbolic-ref *)",
+      "Bash(git push *)"
     ]
   }
 }
