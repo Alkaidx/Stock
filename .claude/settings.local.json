@@ -20,7 +20,8 @@
       "Bash(git remote *)",
       "Bash(ssh *)",
       "Bash(git pull *)",
-      "Bash(git branch *)"
+      "Bash(git branch *)",
+      "Bash(git symbolic-ref *)"
     ]
   }
 }
