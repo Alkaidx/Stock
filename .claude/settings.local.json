@@ -14,7 +14,9 @@
       "Bash(curl *)",
       "Bash(happy *)",
       "Bash(git init *)",
-      "Bash(git add *)"
+      "Bash(git add *)",
+      "Bash(git submodule *)",
+      "Bash(git commit *)"
     ]
   }
 }
