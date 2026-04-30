@@ -8,7 +8,11 @@
       "Bash(python test_alerts.py)",
       "Bash(python test_tdx_integration.py)",
       "Bash(python -c \"print\\('测试通达信路径'\\)\")",
-      "Bash(python test_basic.py)"
+      "Bash(python test_basic.py)",
+      "Bash(git clone *)",
+      "WebFetch(domain:github.com)",
+      "Bash(curl *)",
+      "Bash(happy *)"
     ]
   }
 }
